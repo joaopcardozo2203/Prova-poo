@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "prova dia 20-05/1.0.0": {
+        "runtime": {
+          "prova dia 20-05.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "prova dia 20-05/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
